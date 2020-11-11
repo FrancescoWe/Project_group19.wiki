@@ -1,5 +1,7 @@
 Project: Vogliamo creare un'applicazione web che permetta di visualizzare le previsioni meteo.
+
 GROUP ID: 19
+
 Team Members: 
 * Nicolò Monico
 * Leonardo D'incau
