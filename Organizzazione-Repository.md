@@ -3,7 +3,9 @@ server.js permette di collegarsi al server sulla porta 3000 o sulla porta di "am
 app.js invece permette di gestire i middleware, la connessione con il database ecc...
 
 La cartella api contiene a sua volta 2 cartelle: 
+
 -models
+
 -routes
 
 La cartella models contiene gli schemi che vengono utilizzati da mongoose e dal database,
