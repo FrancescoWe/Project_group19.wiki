@@ -1,0 +1,1 @@
+Come database abbiamo utilizzato mongodb in locale, al fine di poterlo utilizzare è necessario quindi installare mongodb sulla propria macchina poichè tutti i dati vengono salvati in locale. Questo permette di testare "l'applicazione", per un'implementazione futura sarebbe necessario utilizzare un servizio del database online.  
