@@ -5,3 +5,5 @@ L'applicazione mostrerà a schermo 5 giorni, sarà possibile verificare solo le 
 L'itinerario è in fase di sviluppo, tuttavia si cercherà di renderlo presente. 
 Il login non è necessario a meno che non si voglia creare un itinerario.
 Non sarà possibile ricevere notifiche.
+
+La visione della mappa google per ora non è disponibile, stiamo cercando di capire se riusciremo a implementarla, ma per ora preferiamo focalizzarci sull'aspetto del meteo e dell'itinerario per l'utente.
