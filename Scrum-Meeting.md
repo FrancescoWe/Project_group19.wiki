@@ -1,0 +1,3 @@
+Durante gli scrum meeting sono emersi problemi soprattutto riguardante la divisione dei compiti, questo a causa del fatto dei nuovi argomenti che tutto il team aveva bisogno di affrontare. Al fine di risolvere la questione è stato deciso di lavorare in gruppo a più parti dell'applicazione, cercando quindi di imparare tutti i vari aspetti del progetto. A questo punto, una volta assimilati i concetti fondamentali, vengono divisi i vari compiti tra i membri del progetto. In caso di problemi ci si è sempre aiutati e il daily scrum ha permesso soprattutto ciò. 
+
+Sono emerse diverse difficoltà riguardanti l'uso di apiary, infatti per ora è presente solo la api dello user e quella del mete, puntiamo in futuro a inserire anche quella dell'itinerario meteo.
