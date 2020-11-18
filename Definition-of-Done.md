@@ -1,0 +1,1 @@
+La nostra definizione di done indica un sistema funzionante. Se l'applicazione risponde correttamente e riporta i dati scelti allora significa che è pronta all'utilizzo. Ciò non significa quindi che non sia pronta a migliorie, tuttavia risponde nella maniera corretta e permette all'utente di ottenere ciò che si aspetta. 
