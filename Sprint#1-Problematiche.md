@@ -1,0 +1,4 @@
+Le problematiche emerse dal primo sprint riguardano soprattutto la divisione dei compiti e l'implementazione delle Api tramite apiary. 
+La divisione dei compiti è stata complessa in quan to ci siamo trovati a dover dare vita a un'applicazione senza aver "mai" messo mano a delle api, quindi è risultato complicato dividersi questo compito in particolare. 
+
+Inoltre una problematica è stata decidere quale api inserire all'interno del nostro progetto, poichè avendo deciso di creare un'applicazione web riguardante il meteo abbiamo dovuto ottenere le informazioni da una api esterna (perchè non potevamo inventarci i dati), quindi per ovviare a ciò abbiamo deciso di implementare delle api riguardanti l'itinerario meteo che viene inserito nel db e quindi fornito all'utente tramite la nostra api. 
