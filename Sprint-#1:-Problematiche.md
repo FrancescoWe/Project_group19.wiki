@@ -1,3 +1,4 @@
+### In questa sezione trattiamo i problemi principali riscontrati durante il primo sprint.
 Le problematiche emerse dal primo sprint riguardano soprattutto la divisione dei compiti e l'implementazione delle API tramite apiary. 
 La divisione dei compiti è stata complessa in quanto ci siamo trovati a dover dare vita a un'applicazione senza aver "mai" messo mano a delle api, risultando quindi più difficile del previsto.  
 
