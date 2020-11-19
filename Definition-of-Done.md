@@ -1,5 +1,3 @@
-#Definition of Done
-
 La nostra Definition of Done indica un sistema che risponde alle specifiche di base. Se l'applicazione risponde correttamente e riporta i dati scelti allora significa che è pronta all'utilizzo. Ciò non significa quindi che non sia soggetta a migliorie, ma che risponda nella maniera corretta e permetta all'utente di ottenere dei dati validi. 
 La done indica quindi la soddisfazione dei requisiti del progetto che si ha in mente, successivamente vengono apportate le migliorie.
 In particolare:
