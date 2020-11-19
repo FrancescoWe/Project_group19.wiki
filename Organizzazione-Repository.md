@@ -1,3 +1,4 @@
+### In questa sezione esponiamo l'organizzazione della nostra repository e il suo contenuto.
 Nella cartella "group_19" sono presenti i file "server.js", "app.js" e il resto delle cartelle del progetto. 
 Il file "server.js" permette di collegarsi al server sulla tramite localhost:3000 o sulla porta di "ambiente" del sistema, mentre il file "app.js" permette di gestire i middleware, la connessione con il database e la loro interazione con l'interfaccia html.
 
