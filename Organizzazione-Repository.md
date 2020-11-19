@@ -6,10 +6,8 @@ Le cartelle presenti alla base del progetto sono:
 * static: contiene il file "script.js", in cui è definita la logica in JavaScript, e il file "index.html" che consiste nell'interfaccia web dell'applicazione.
 
 * api, che a sua volte contiene:
-*      
-***
-models: contiene gli schemi che vengono utilizzati da mongoose e dal database.
-routes: contiene i metodi get, post, ecc per gli oggetti presenti nel database.
+*      models, che contiene gli schemi utilizzati da mongoose e dal database.
+*      routes, che contiene i vari metodi (Get, Post, ...) per gli oggetti presenti nel database.
 
 
 
