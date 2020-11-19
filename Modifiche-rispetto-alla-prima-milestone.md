@@ -1,3 +1,4 @@
+### In questa sezione trattiamo le modifiche che abbiamo effettuato rispetto alla nostra idea iniziale (e dunque alla prima milestone).
 A differenza della prima milestone nel progetto non verrà effettuato un login tramite Google, bensì tramite database creato appositamente (anche se da concludere e migliorare la grafica del login). Sarà necessaria dunque una registrazione che determinerà l'inserimento di un utente nel database stesso.
 Il login non è necessario per la ricerca del meteo: la sua utilità è strettamente legata alla creazione di un itinerario.
 Non sarà possibile ricevere notifiche.
