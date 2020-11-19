@@ -1,3 +1,5 @@
+# Ad ogni meeting abbiamo trascritto i principali problemi riscontrati e qui sono riportati in maniera sintetica ma esaustiva.
+
 Negli scrum meeting iniziali sono emersi problemi riguardanti soprattutto le nozioni base, in quanto era necessario capire a pieno le funzionalità Push, Pull e Merge per poter lavorare in maniera corretta e senza sovrascrivere i dati dei colleghi.
 
 Durante gli scrum meeting successivi sono emersi problemi soprattutto dovuti ai nuovi argomenti che tutto il team aveva bisogno di comprendere durante lo svolgimento del corso. Al fine di risolvere la questione è stato deciso di lavorare in gruppo a più parti dell'applicazione, cercando quindi di comprendere le varie sfaccettature della struttura del progetto. Una volta assimilati i concetti fondamentali, i vari compiti sono stati divisi tra i membri del progetto. Il daily scrum è stato molto utile per affrontare insieme i problemi riscontrati nella fase individuale. 
