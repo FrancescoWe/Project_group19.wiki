@@ -1,4 +1,4 @@
-Project: Creazione di un'applicazione web che permetta di visualizzare le previsioni meteo.
+### Project: Creazione di un'applicazione web che permetta di visualizzare le previsioni meteo.
 
 GROUP ID: 19
 
