@@ -1,4 +1,4 @@
-## Ad ogni meeting abbiamo trascritto i principali problemi riscontrati e qui sono riportati in maniera sintetica ma esaustiva.
+### Ad ogni meeting abbiamo trascritto i principali problemi riscontrati e qui sono riportati in maniera sintetica ma esaustiva.
 
 Negli scrum meeting iniziali sono emersi problemi riguardanti soprattutto le nozioni base, in quanto era necessario capire a pieno le funzionalità Push, Pull e Merge per poter lavorare in maniera corretta e senza sovrascrivere i dati dei colleghi.
 
