@@ -4,7 +4,7 @@ In particolare:
 1. Requisito base del sito soddisfatto (ricerca di una città e restituzione del relativo meteo corrente)
 2. Codice rivisto e testato da ogni elemento del team
 3. Codice commentato
-4. Base grafica non molto avanzata
+4. Base grafica non molto avanzata (necessaria solo per verificare il funzionamento effettivo dell'applicazione web)
 5. Possibilità di effettuare login
 6. Implementazione database online tramite MongoDB
 7. Inizio di implementazione itinerario
