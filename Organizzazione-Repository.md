@@ -3,16 +3,13 @@ Il file "server.js" permette di collegarsi al server sulla tramite localhost:300
 
 Le cartelle presenti alla base del progetto sono:
 
--api
+* static: contiene il file "script.js", in cui è definita la logica in JavaScript, e il file "index.html" che consiste nell'interfaccia web dell'applicazione.
 
--static: contiene la logica javascript e html dell'applicazione
+* api, che a sua volte contiene:
 
+1. models: contiene gli schemi che vengono utilizzati da mongoose e dal database.
 
-La cartella api contiene a sua volta 2 cartelle: 
-
--models: contiene gli schemi che vengono utilizzati da mongoose e dal database,
-
--routes: contiene i metodi get, post, ecc per gli oggetti presenti nel database.
+2.  routes: contiene i metodi get, post, ecc per gli oggetti presenti nel database.
 
 
 
