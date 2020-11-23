@@ -42,7 +42,7 @@ A seguito di alcuni scrum meeting in cui sono state riscontrate delle difficolt�
 Sono emerse inoltre diverse difficoltà riguardanti l'uso di apiary: infatti per il momento, sono presenti solo la api per lo user e quella del meteo; il nostro obiettivo è comprendere a pieno le potenzialità di questo mezzo e per questo puntiamo in futuro a inserire anche una api per l'itinerario meteo.
 
 ***
-### Scrum 1
+### Sprint 1
 
 * Link al primo sprint backlog: https://docs.google.com/spreadsheets/d/10RU3OLIkrngLfuIs1sQEOZFotOalWzKq79I0QeyoKMA/edit?usp=sharing
 
