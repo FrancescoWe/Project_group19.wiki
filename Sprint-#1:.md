@@ -6,6 +6,7 @@ Nel primo Sprint, il nostro obiettivo era quello di fornire una applicazione web
 2. Meteo "settimanale" di una città qualsiasi
 3. Login da parte di un utente
 
+La nostra prima release comprende dunque queste tre funzionalità.
 Inoltre ci siamo predisposti per poter completare un "itinerario meteo" nel secondo Sprint, iniziando ad implementarlo già durante il primo.
 
 ***
