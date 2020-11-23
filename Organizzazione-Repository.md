@@ -6,6 +6,8 @@ Le cartelle presenti alla base del progetto sono:
 
 * static: contiene il file "script.js", in cui è definita la logica in JavaScript, e il file "index.html" che consiste nell'interfaccia web dell'applicazione.
 
+* testing: contiene i file necessari ai test di Jest.
+
 * api
 
 La cartella api a sua volta contiene:
