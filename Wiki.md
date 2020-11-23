@@ -13,3 +13,66 @@ Documenti:
 * Link al Brainstorming Workshop: https://docs.google.com/document/d/1kYH2Dth2luUpbX5-MAFTuJcH1-hBqv4gLQen7TxRH5Y/edit?usp=sharing
 * Link alla DEMO Heroku:  https://blooming-savannah-66024.herokuapp.com/
 * Link ad Apiary: https://app.apiary.io/apiproject19/editor
+
+***
+### Informazioni generali sul progetto
+Il nostro gruppo vorrebbe presentare come prodotto un sito web che idealmente permetta di consultare il meteo di una città ricercata dall'utente. In particolare:
+
+1. Ricerca del meteo attuale
+2. Ricerca del meteo nell'arco di un tempo predeterminato (fino a 5 giorni più avanti, considerando anche scarsa la veridicità dei dati successivi)
+3. Ricerca del meteo di un itinerario di città (per permettere di verificare il meteo di tutte le città inserite, utile ad esempio per un viaggio)
+
+***
+### Variazioni rispetto alla prima milestone
+A differenza della prima milestone nel progetto non verrà effettuato un login tramite Google, bensì tramite database creato appositamente (anche se da concludere e migliorare la grafica del login). Sarà necessaria dunque una registrazione che determinerà l'inserimento di un utente nel database stesso. Il login non è necessario per la ricerca del meteo: la sua utilità è strettamente legata alla creazione di un itinerario. Non sarà possibile ricevere notifiche.
+
+L'applicazione mostrerà a schermo un arco di 5 giorni, dei quali sarà possibile verificare solo le informazioni "base" riguardante il loro meteo. L'itinerario è in fase di sviluppo, tuttavia si cercherà di renderlo presente.
+
+La visione della Mappa per ora non è disponibile, stiamo ancora valutando se sia una feature effettivamente utile e ricercata dall'utente. Prima di implementarla, dunque, preferiamo focalizzarci sull'aspetto del meteo e dell'itinerario sopra citati.
+
+***
+### Scrum meeting
+Negli scrum meeting iniziali sono emersi problemi riguardanti soprattutto le nozioni base, in quanto era necessario capire a pieno le funzionalità Push, Pull e Merge per poter lavorare in maniera corretta e senza sovrascrivere i dati dei colleghi.
+
+Durante gli scrum meeting successivi sono emersi problemi soprattutto dovuti ai nuovi argomenti che tutto il team aveva bisogno di comprendere durante lo svolgimento del corso. Al fine di risolvere la questione è stato deciso di lavorare in gruppo a più parti dell'applicazione, cercando quindi di comprendere le varie sfaccettature della struttura del progetto. Una volta assimilati i concetti fondamentali, i vari compiti sono stati divisi tra i membri del progetto. Il daily scrum è stato molto utile per affrontare insieme i problemi riscontrati nella fase individuale.
+
+A seguito di alcuni scrum meeting in cui sono state riscontrate delle difficoltà nell'uso di branch, il gruppo ha deciso di lavorare su un unico branch (quello principale) a "turno" in modo da evitare errori che sono stati riscontrati nella prima fase di sviluppo (che hanno causato delle perdite di dati).
+
+Sono emerse inoltre diverse difficoltà riguardanti l'uso di apiary: infatti per il momento, sono presenti solo la api per lo user e quella del meteo; il nostro obiettivo è comprendere a pieno le potenzialità di questo mezzo e per questo puntiamo in futuro a inserire anche una api per l'itinerario meteo.
+
+***
+### Organizzazione repository
+Nella cartella "group_19" sono presenti i file "server.js", "app.js" e il resto delle cartelle del progetto. Il file "server.js" permette di collegarsi al server sulla tramite localhost:3000 o sulla porta di "ambiente" del sistema, mentre il file "app.js" permette di gestire i middleware, la connessione con il database e la loro interazione con l'interfaccia html.
+
+Le cartelle presenti alla base del progetto sono:
+
+* static: contiene il file "script.js", in cui è definita la logica in JavaScript, e il file "index.html" che consiste nell'interfaccia web dell'applicazione.
+
+* testing: contiene i file necessari ai test di Jest.
+
+* api
+
+La cartella api a sua volta contiene:
+
+* la cartella models, che contiene gli schemi utilizzati da mongoose e dal database.
+* la cartella routes, che contiene i vari metodi (Get, Post, ...) per gli oggetti presenti nel database.
+
+***
+### Strategia di branching
+Come già spiegato, la nostra strategia di branching consiste nell'utilizzare solamente il main branch. Questa decisione è scaturita dal fatto che il lavoro viene spesso eseguito in gruppo dopo ogni scrum meeting, pertanto i push e i pull vengono definiti dall'intero team su discord. Inoltre un iniziale disguido nell'utilizzo di un branch a testa abbiamo concluso che fosse più sicuro lavorare in questo modo per evitare sovrascrizioni di dati. Questo ci ha permesso di avere un codice "pulito" e di rimanere sempre aggiornati senza problemi di merge.
+
+***
+### Definition of Done
+
+
+Per il primo sprint, la nostra Definition of Done indica un sistema che risponde alle specifiche di base. Se l'applicazione risponde correttamente e riporta i dati scelti allora significa che è pronta all'utilizzo. Ciò non significa quindi che non sia soggetta a migliorie, ma che risponda nella maniera corretta e permetta all'utente di ottenere dei dati validi. La done indica quindi la soddisfazione dei requisiti del progetto che si ha in mente, successivamente vengono apportate le migliorie. In particolare:
+1. Requisito base del sito soddisfatto (ricerca di una città e restituzione del relativo meteo corrente)
+2. Codice rivisto e testato
+3. Codice commentato
+4. Base grafica non molto avanzata (necessaria solo per verificare il funzionamento effettivo dell'applicazione web)
+5. Possibilità di effettuare login
+6. Implementazione database online tramite MongoDB
+7. Inizio di implementazione itinerario
+
+***
+### 
