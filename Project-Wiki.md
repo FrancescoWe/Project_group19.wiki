@@ -93,6 +93,3 @@ Per il primo sprint, la nostra Definition of Done indica un sistema che risponde
 5. Possibilità di effettuare login
 6. Implementazione database online tramite MongoDB
 7. Inizio dell'implementazione della funzione itinerario
-
-***
-### 
