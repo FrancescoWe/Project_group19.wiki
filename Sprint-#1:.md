@@ -1,6 +1,15 @@
 ### In questa sezione trattiamo i problemi principali riscontrati durante il primo sprint.
 * Link al primo sprint backlog: https://docs.google.com/spreadsheets/d/10RU3OLIkrngLfuIs1sQEOZFotOalWzKq79I0QeyoKMA/edit?usp=sharing
 
+Nel primo Sprint, il nostro obiettivo era quello di fornire una applicazione web con le funzionalità di base emerse durante la prima milestone, ovvero:
+1. Meteo corrente di una città qualsiasi
+2. Meteo "settimanale" di una città qualsiasi
+3. Login da parte di un utente
+
+Inoltre ci siamo predisposti per poter completare un "itinerario meteo" nel secondo Sprint, iniziando ad implementarlo già durante il primo.
+
+***
+
 Le problematiche emerse dal primo sprint riguardano soprattutto la divisione dei compiti e l'implementazione delle API tramite apiary. 
 La divisione dei compiti è stata complessa in quanto ci siamo trovati a dover dare vita a un'applicazione senza aver "mai" messo mano a delle api, risultando quindi più difficile del previsto.  
 
