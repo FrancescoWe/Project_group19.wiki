@@ -2,7 +2,7 @@ La nostra Definition of Done indica un sistema che risponde alle specifiche di b
 La done indica quindi la soddisfazione dei requisiti del progetto che si ha in mente, successivamente vengono apportate le migliorie.
 In particolare:
 1. Requisito base del sito soddisfatto (ricerca di una città e restituzione del relativo meteo corrente)
-2. Codice rivisto e testato da ogni elemento del team
+2. Codice rivisto e testato
 3. Codice commentato
 4. Base grafica non molto avanzata (necessaria solo per verificare il funzionamento effettivo dell'applicazione web)
 5. Possibilità di effettuare login
