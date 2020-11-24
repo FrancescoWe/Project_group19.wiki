@@ -13,6 +13,7 @@ Documenti:
 * Link al Brainstorming Workshop: https://docs.google.com/document/d/1kYH2Dth2luUpbX5-MAFTuJcH1-hBqv4gLQen7TxRH5Y/edit?usp=sharing
 * Link alla DEMO Heroku:  https://serene-beach-56442.herokuapp.com/
 * Link ad Apiary: https://app.apiary.io/apiproject19/editor
+* Link al primo sprint backlog: https://docs.google.com/spreadsheets/d/10RU3OLIkrngLfuIs1sQEOZFotOalWzKq79I0QeyoKMA/edit?usp=sharing
 
 ***
 ### Informazioni generali sul progetto
