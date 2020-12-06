@@ -4,7 +4,7 @@ GROUP ID: 19
 
 Team Members: 
 * Nicolò Monico
-* Leonardo D'incau
+* Leonardo D'Incau
 * Giacomo Catelan
 * Francesco Weikmann
 
