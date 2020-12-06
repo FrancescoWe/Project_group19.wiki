@@ -85,8 +85,6 @@ Come già spiegato, la nostra strategia di branching consiste nell'utilizzare so
 
 ***
 ### Definition of Done
-
-
 Per il primo sprint, la nostra Definition of Done indica un sistema che risponde alle specifiche di base. Se l'applicazione risponde correttamente e riporta i dati scelti allora significa che è pronta all'utilizzo. Ciò non significa quindi che non sia soggetta a migliorie, ma che risponda nella maniera corretta e permetta all'utente di ottenere dei dati validi. La "Done" indica quindi la soddisfazione dei requisiti del progetto che si ha in mente, successivamente vengono apportate le migliorie. In particolare:
 1. Requisito base del sito soddisfatto (ricerca di una città e restituzione del relativo meteo corrente)
 2. Codice rivisto e testato
@@ -95,3 +93,10 @@ Per il primo sprint, la nostra Definition of Done indica un sistema che risponde
 5. Possibilità di effettuare login
 6. Implementazione database online tramite MongoDB
 7. Inizio dell'implementazione della funzione itinerario
+
+***
+### Sprint 2
+Nel secondo Sprint, abbiamo costruito la parte di frontend del nostro sito utilizzando REACT, una libreria JS adatta alla costruzione di UI.
+La nostra release comprende dunque le funzionalità indicate nel primo Sprint, unite a quella dell'itinerario.
+
+Non sono emerse particolari difficoltà e il nostro metodo di costruzione della parte frontend si è sviluppato, come quello di backend, prevalentemente lavorando contemporaneamente in gruppo.
