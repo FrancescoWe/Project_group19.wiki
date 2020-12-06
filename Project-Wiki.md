@@ -100,3 +100,4 @@ Nel secondo Sprint, abbiamo costruito la parte di frontend del nostro sito utili
 La nostra release comprende dunque le funzionalità indicate nel primo Sprint, unite a quella dell'itinerario.
 
 Non sono emerse particolari difficoltà e il nostro metodo di costruzione della parte frontend si è sviluppato, come quello di backend, prevalentemente lavorando contemporaneamente in gruppo.
+Esiste un piccolo bug dovuto a conflitti con Heroku che fa "laggare" lo scroll della pagina dopo la ricerca di una città sugli schermi di risoluzione minore.
