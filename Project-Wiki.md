@@ -96,6 +96,8 @@ Per il primo sprint, la nostra Definition of Done indica un sistema che risponde
 
 ***
 ### Sprint 2
+
+* Link al secondo sprint backlog: https://docs.google.com/spreadsheets/d/10RU3OLIkrngLfuIs1sQEOZFotOalWzKq79I0QeyoKMA/edit?pli=1#gid=2000087730
 Nel secondo Sprint, il nostro obiettivo è stato quello di costruire la parte di frontend del nostro sito utilizzando REACT, una libreria JS adatta alla costruzione di UI.
 La nostra release comprende dunque le funzionalità indicate nel primo Sprint  (alcune delle quali migliorate), unite a quella dell'itinerario.
 
