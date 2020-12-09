@@ -45,24 +45,6 @@ A seguito di alcuni scrum meeting in cui sono state riscontrate delle difficolt�
 Sono emerse inoltre diverse difficoltà riguardanti l'uso di apiary: infatti per il momento, sono presenti solo alcune informazioni, in quanto il progetto è ancora in fase di sviluppo.
 
 ***
-### Sprint 1
-
-* Link al primo sprint backlog: https://docs.google.com/spreadsheets/d/10RU3OLIkrngLfuIs1sQEOZFotOalWzKq79I0QeyoKMA/edit?usp=sharing
-
-Nel primo Sprint, il nostro obiettivo era quello di fornire una applicazione web con le funzionalità di base derivate dalla prima milestone, ovvero:
-1. Meteo corrente di una città qualsiasi
-2. Meteo "settimanale" di una città qualsiasi
-3. Login da parte di un utente
-
-La nostra prima release comprende dunque queste tre funzionalità .
-Inoltre ci siamo predisposti per poter completare un "itinerario meteo" nel secondo Sprint, iniziando ad implementarlo già durante il primo.
-
-Le problematiche riscontrate nel primo sprint riguardano soprattutto la divisione dei compiti e l'implementazione delle API nel progetto. 
-La divisione dei compiti è stata complessa in quanto ci siamo trovati a dover dare vita a un'applicazione senza aver "mai" messo mano a delle API, risultando quindi più difficile del previsto.  
-
-Un'altra problematica è stata quella di decidere quale API inserire all'interno del nostro progetto, poichè avendo deciso di creare un'applicazione web riguardante le previsioni meteo, abbiamo dovuto ottenere i dati da una API esterna (per avere una determinata veridicità dei dati, non potendoci procurare autonomamente le previsioni meteo giorno per giorno). Per ovviare a ciò abbiamo deciso, per l'appunto, di implementare delle API riguardanti un itinerario meteo che viene inserito nel database e quindi fornito all'utente tramite il nostro sito web.
-
-***
 ### Organizzazione repository
 Nella cartella "group_19" sono presenti i file "server.js", "app.js" e il resto delle cartelle del progetto. Il file "server.js" permette di collegarsi al server tramite la porta di ambiente del sistema o, alternativamente, la porta 3000, mentre il file "app.js" permette di gestire i middleware, la connessione con il database e la loro interazione con l'interfaccia html.
 
@@ -93,6 +75,24 @@ Per il primo sprint, la nostra Definition of Done indica un sistema che risponde
 5. Possibilità di effettuare login
 6. Implementazione database online tramite MongoDB
 7. Inizio dell'implementazione della funzione itinerario
+
+***
+### Sprint 1
+
+* Link al primo sprint backlog: https://docs.google.com/spreadsheets/d/10RU3OLIkrngLfuIs1sQEOZFotOalWzKq79I0QeyoKMA/edit?usp=sharing
+
+Nel primo Sprint, il nostro obiettivo era quello di fornire una applicazione web con le funzionalità di base derivate dalla prima milestone, ovvero:
+1. Meteo corrente di una città qualsiasi
+2. Meteo "settimanale" di una città qualsiasi
+3. Login da parte di un utente
+
+La nostra prima release comprende dunque queste tre funzionalità .
+Inoltre ci siamo predisposti per poter completare un "itinerario meteo" nel secondo Sprint, iniziando ad implementarlo già durante il primo.
+
+Le problematiche riscontrate nel primo sprint riguardano soprattutto la divisione dei compiti e l'implementazione delle API nel progetto. 
+La divisione dei compiti è stata complessa in quanto ci siamo trovati a dover dare vita a un'applicazione senza aver "mai" messo mano a delle API, risultando quindi più difficile del previsto.  
+
+Un'altra problematica è stata quella di decidere quale API inserire all'interno del nostro progetto, poichè avendo deciso di creare un'applicazione web riguardante le previsioni meteo, abbiamo dovuto ottenere i dati da una API esterna (per avere una determinata veridicità dei dati, non potendoci procurare autonomamente le previsioni meteo giorno per giorno). Per ovviare a ciò abbiamo deciso, per l'appunto, di implementare delle API riguardanti un itinerario meteo che viene inserito nel database e quindi fornito all'utente tramite il nostro sito web.
 
 ***
 ### Sprint 2
