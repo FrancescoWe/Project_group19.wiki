@@ -54,6 +54,8 @@ Le cartelle presenti alla base del progetto sono:
 
 * testing: contiene i file necessari ai test di Jest.
 
+* client: contiene i file relativi a React, per l'interfaccia utente.
+
 * api
 
 La cartella "api" a sua volta contiene:
