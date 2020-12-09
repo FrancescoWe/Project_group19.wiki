@@ -13,7 +13,7 @@ Documenti:
 * Link al Brainstorming Workshop: https://docs.google.com/document/d/1kYH2Dth2luUpbX5-MAFTuJcH1-hBqv4gLQen7TxRH5Y/edit?usp=sharing
 * Link alla DEMO Heroku:  https://serene-beach-56442.herokuapp.com/
 * Link ad Apiary: https://app.apiary.io/apiproject19/editor
-* Link al primo sprint backlog: https://docs.google.com/spreadsheets/d/10RU3OLIkrngLfuIs1sQEOZFotOalWzKq79I0QeyoKMA/edit?usp=sharing
+* Link allo sprint backlog (due fogli, uno per sprint): https://docs.google.com/spreadsheets/d/10RU3OLIkrngLfuIs1sQEOZFotOalWzKq79I0QeyoKMA/edit?usp=sharing
 * Link al Database: https://cloud.mongodb.com/v2/5fa6ba668235471d2391fb9e#clusters
 
 ***
@@ -96,8 +96,7 @@ Per il primo sprint, la nostra Definition of Done indica un sistema che risponde
 
 ***
 ### Sprint 2
-Nel secondo Sprint, abbiamo costruito la parte di frontend del nostro sito utilizzando REACT, una libreria JS adatta alla costruzione di UI.
-La nostra release comprende dunque le funzionalità indicate nel primo Sprint, unite a quella dell'itinerario.
+Nel secondo Sprint, il nostro obiettivo è stato quello di costruire la parte di frontend del nostro sito utilizzando REACT, una libreria JS adatta alla costruzione di UI.
+La nostra release comprende dunque le funzionalità indicate nel primo Sprint  (alcune delle quali migliorate), unite a quella dell'itinerario.
 
-Non sono emerse particolari difficoltà e il nostro metodo di costruzione della parte frontend si è sviluppato, come quello di backend, prevalentemente lavorando contemporaneamente in gruppo.
-Esiste un piccolo bug dovuto a conflitti con Heroku che fa "laggare" lo scroll della pagina dopo la ricerca di una città sugli schermi di risoluzione minore.
+Non si sono manifestate particolari difficoltà e il nostro metodo di costruzione della parte frontend si è sviluppato, come quello di backend, prevalentemente lavorando in gruppo, per permettere uniformità decisionale sulla grafica della nostra UI.
