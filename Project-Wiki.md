@@ -38,11 +38,13 @@ La visione della Mappa per ora non è disponibile, stiamo ancora valutando se si
 ### Scrum meeting
 Negli scrum meeting iniziali sono emersi problemi riguardanti soprattutto le nozioni base, in quanto era necessario capire a pieno le funzionalità Push, Pull e Merge per poter lavorare in maniera corretta e senza sovrascrivere i dati dei colleghi.
 
-Durante gli scrum meeting successivi sono sorte delle problematiche soprattutto dovute ai nuovi argomenti che tutto il team aveva bisogno di comprendere durante lo svolgimento del corso. Al fine di risolvere la questione è stato deciso di lavorare in gruppo a più parti dell'applicazione, cercando quindi di comprendere le varie sfaccettature della struttura del progetto. Una volta assimilati i concetti fondamentali, i vari compiti sono stati divisi tra i membri del progetto (come si evince dallo sprint backlog). Il daily scrum è stato molto utile per affrontare insieme i problemi riscontrati nella fase individuale.
+Durante gli scrum meeting successivi sono sorte delle problematiche soprattutto dovute ai nuovi argomenti che tutto il team aveva bisogno di comprendere durante lo svolgimento del corso. Al fine di risolvere la questione è stato deciso di lavorare in gruppo a più parti dell'applicazione, cercando quindi di comprendere le varie sfaccettature della struttura del progetto. Una volta assimilati i concetti fondamentali, i vari compiti sono stati divisi tra i membri del progetto (come si evince dallo sprint backlog, nonostante i push alla repository siano stati fatti individualmente). Il daily scrum è stato molto utile per affrontare insieme i problemi riscontrati nella fase individuale.
 
 A seguito di alcuni scrum meeting in cui sono state riscontrate delle difficoltà nell'uso di branch, il gruppo ha deciso di lavorare su un unico branch (quello principale) a "turno" in modo da evitare errori che sono stati riscontrati nella prima fase di sviluppo (che hanno causato delle perdite di dati).
 
 Sono emerse inoltre diverse difficoltà riguardanti l'uso di apiary: infatti per il momento, sono presenti solo alcune informazioni, in quanto il progetto è ancora in fase di sviluppo.
+
+Durante il secondo sprint, i daily scrum sono serviti a lavorare in gruppo per la realizzazione di una grafica che soddisfasse tutti i componenti dello stesso.
 
 ***
 ### Organizzazione repository
