@@ -34,6 +34,8 @@ L'itinerario è in fase di sviluppo, tuttavia si cercherà di renderlo presente.
 
 La visione della Mappa per ora non è disponibile, stiamo ancora valutando se sia una feature effettivamente utile e ricercata dall'utente. Prima di implementarla, dunque, preferiamo focalizzarci sugli aspetti del meteo e dell'itinerario sopra citati.
 
+Durante il secondo sprint è stato deciso di non implementare questa feature in quanto ritenuta poco necessaria.
+
 ***
 ### Scrum meeting
 Negli scrum meeting iniziali sono emersi problemi riguardanti soprattutto le nozioni base, in quanto era necessario capire a pieno le funzionalità Push, Pull e Merge per poter lavorare in maniera corretta e senza sovrascrivere i dati dei colleghi.
