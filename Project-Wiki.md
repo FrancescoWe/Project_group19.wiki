@@ -25,6 +25,9 @@ Il nostro gruppo vorrebbe presentare come prodotto un sito web che idealmente pe
 3. Ricerca del meteo di un itinerario di città (per permettere di verificare il meteo di tutte le città inserite, utile ad esempio per un viaggio)
 4. Registrazione e Login utente per poter salvare i propri itinerari meteo
 
+Per cercare il meteo attuale, dopo essere entrati nel sito, basterà scrivere il nome di una città e poi premere sul tasto search, così da visualizzare a schermo il meteo del giorno corrente e il meteo dei 5 giorni successivi.
+Per visualizzare gli itinerari, invece, si dovrà essere registrati e loggati al sito. Dopo aver effettuato il login, infatti, l'utente vedrà comparire in alto la scritta "Your Itineraries", che, se premuta, rimanderà alla pagina di gestione degli stessi.
+
 ***
 ### Variazioni rispetto alla prima milestone
 A differenza della prima milestone, nel progetto non verrà effettuato un login tramite Google, bensì tramite database creato appositamente (anche se la grafica del login è da migliorare e concludere). Sarà necessaria dunque una registrazione che determinerà l'inserimento di un utente nel database stesso. Il login non è necessario per la ricerca del meteo: la sua utilità è strettamente legata alla creazione di un itinerario. Non sarà possibile ricevere notifiche.
