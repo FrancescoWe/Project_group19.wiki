@@ -113,4 +113,7 @@ La nostra release comprende dunque le funzionalità indicate nel primo Sprint  (
 
 Non si sono manifestate particolari difficoltà e il nostro metodo di costruzione della parte frontend si è sviluppato, come quello di backend, prevalentemente lavorando in gruppo, per permettere uniformità decisionale sulla grafica della nostra UI.
 
-L'unica piccolezza da sottolineare è che se una pagina viene refreshata, l'utente rimane loggato ma i suoi dati asranno visibili solo se si cambierà pagina e si ritornerà a quella che si voleva visionare.
+Le uniche piccolezze da sottolineare sono: 
+* Se una pagina viene refreshata, l'utente rimane loggato ma i suoi dati asranno visibili solo se si cambierà pagina e si ritornerà a quella che si voleva visionare.
+
+* Se l'utente nella Home vuole cercare il meteo di una città, potrà farlo tramite la pressione del tasto "Search" e non tramite la pressione del key "Enter".
