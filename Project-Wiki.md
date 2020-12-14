@@ -75,7 +75,7 @@ La cartella "api" a sua volta contiene:
 Come già spiegato, la nostra strategia di branching consiste nell'utilizzare solamente il main branch. Questa decisione è scaturita dal fatto che il lavoro viene spesso eseguito in gruppo dopo ogni scrum meeting, pertanto i push e i pull vengono definiti dall'intero team in video-conferenza. Inoltre, un iniziale disguido nell'utilizzo di un branch a testa ci ha indotto a sostenere che fosse più sicuro lavorare in questo modo per evitare sovrascrizioni di dati. Questo ci ha permesso di avere un codice "pulito" e di rimanere sempre aggiornati senza problemi di merge o altro.
 
 ***
-### Definition of Done
+### Definition of Done 1
 Per il primo sprint, la nostra Definition of Done indica un sistema che risponde alle specifiche di base. Se l'applicazione risponde correttamente e riporta i dati scelti allora significa che è pronta all'utilizzo. Ciò non significa quindi che non sia soggetta a migliorie, ma che risponda nella maniera corretta e permetta all'utente di ottenere dei dati validi. La "Done" indica quindi la soddisfazione dei requisiti del progetto che si ha in mente, successivamente vengono apportate le migliorie. In particolare:
 1. Requisito base del sito soddisfatto (ricerca di una città e restituzione del relativo meteo corrente)
 2. Codice rivisto e testato
@@ -104,6 +104,13 @@ La divisione dei compiti è stata complessa in quanto ci siamo trovati a dover d
 Un'altra problematica è stata quella di decidere quale API inserire all'interno del nostro progetto, poichè avendo deciso di creare un'applicazione web riguardante le previsioni meteo, abbiamo dovuto ottenere i dati da una API esterna (per avere una determinata veridicità dei dati, non potendoci procurare autonomamente le previsioni meteo giorno per giorno). Per ovviare a ciò abbiamo deciso, per l'appunto, di implementare delle API riguardanti un itinerario meteo che viene inserito nel database e quindi fornito all'utente tramite il nostro sito web.
 
 ***
+### Definition of Done 2
+Per il secondo sprint, la nostra Definition of Done indica una applicazione web di aspetto gradevole e performante. L'applicazione risponde correttamente e riporta i dati scelti. In particolare:
+1. Ricerca di una città e restituzione del relativo meteo corrente e forecast tramite homepage (utilizzando il tasto search)
+2. Login e Logout funzionanti, modifica account tramite pagine e tasti relativi
+3. Aggiunta itinerari tramite pagina specifica presente solo in caso di login
+
+***
 ### Sprint 2
 
 * Link al secondo sprint backlog: https://docs.google.com/spreadsheets/d/10RU3OLIkrngLfuIs1sQEOZFotOalWzKq79I0QeyoKMA/edit?pli=1#gid=2000087730
@@ -114,6 +121,6 @@ La nostra release comprende dunque le funzionalità indicate nel primo Sprint  (
 Non si sono manifestate particolari difficoltà e il nostro metodo di costruzione della parte frontend si è sviluppato, come quello di backend, prevalentemente lavorando in gruppo, per permettere uniformità decisionale sulla grafica della nostra UI.
 
 Le uniche piccolezze da sottolineare sono: 
-* Se una pagina viene refreshata, l'utente rimane loggato ma i suoi dati saranno visibili solo se si cambierà pagina e si ritornerà a quella che si voleva visionare.
+* Se una pagina viene refreshata, l'utente rimane loggato ma i suoi dati asranno visibili solo se si cambierà pagina e si ritornerà a quella che si voleva visionare.
 
 * Se l'utente nella Home vuole cercare il meteo di una città, potrà farlo tramite la pressione del tasto "Search" e non tramite la pressione del key "Enter".
