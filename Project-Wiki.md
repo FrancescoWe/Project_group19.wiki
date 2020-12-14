@@ -118,7 +118,8 @@ Per il secondo sprint, la nostra Definition of Done indica una applicazione web 
 Nel secondo Sprint, il nostro obiettivo è stato quello di costruire la parte di frontend del nostro sito utilizzando REACT, una libreria JS adatta alla costruzione di UI.
 La nostra release comprende dunque le funzionalità indicate nel primo Sprint  (alcune delle quali migliorate), unite a quella dell'itinerario.
 
-Non si sono manifestate particolari difficoltà e il nostro metodo di costruzione della parte frontend si è sviluppato, come quello di backend, prevalentemente lavorando in gruppo, per permettere uniformità decisionale sulla grafica della nostra UI.
+Non si sono manifestate particolari difficoltà (se non iniziali, riguardo la comprensione di REACT e Javascript) e il nostro metodo di costruzione della parte frontend si è sviluppato, come quello di backend, prevalentemente lavorando in gruppo, per permettere uniformità decisionale sulla grafica della nostra UI.
+Abbiamo inoltre modificato parte del backend per renderlo più duttile per la parte di frontend.
 
 Le uniche piccolezze da sottolineare sono: 
 * Se una pagina viene refreshata, l'utente rimane loggato ma i suoi dati asranno visibili solo se si cambierà pagina e si ritornerà a quella che si voleva visionare.
