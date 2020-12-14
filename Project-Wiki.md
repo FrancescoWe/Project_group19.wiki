@@ -117,5 +117,3 @@ Le uniche piccolezze da sottolineare sono:
 * Se una pagina viene refreshata, l'utente rimane loggato ma i suoi dati asranno visibili solo se si cambierà pagina e si ritornerà a quella che si voleva visionare.
 
 * Se l'utente nella Home vuole cercare il meteo di una città, potrà farlo tramite la pressione del tasto "Search" e non tramite la pressione del key "Enter".
-
-* Se l'utente dovesse cercare il meteo di una città il cui nome comprende un carattere speciale, dovrà cercarla con lo stesso carattere ma "normale" (ad esempio Forlì verrà cercata con Forli, Düsseldorf verrà cercata con Dusseldorf, eccetera).
