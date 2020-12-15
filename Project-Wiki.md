@@ -26,7 +26,7 @@ Il nostro gruppo vorrebbe presentare come prodotto un sito web che idealmente pe
 4. Registrazione e Login utente per poter salvare i propri itinerari meteo
 
 Per cercare il meteo attuale, dopo essere entrati nel sito, basterà scrivere il nome di una città e poi premere sul tasto search, così da visualizzare a schermo il meteo del giorno corrente e il meteo dei 5 giorni successivi.
-Per visualizzare gli itinerari, invece, si dovrà essere registrati e loggati al sito. Dopo aver effettuato il login, infatti, l'utente vedrà comparire in alto la scritta "Your Itineraries", che, se premuta, rimanderà alla pagina di gestione degli stessi.
+Per visualizzare gli itinerari, invece, si dovrà essere registrati e loggati al sito. Dopo aver effettuato il login, infatti, l'utente vedrà comparire in alto la scritta "Your Itineraries", che, se premuta, rimanderà alla pagina di gestione (e dunque creazione) degli stessi.
 
 ***
 ### Variazioni rispetto alla prima milestone
@@ -106,7 +106,7 @@ Un'altra problematica è stata quella di decidere quale API inserire all'interno
 ***
 ### Definition of Done 2
 Per il secondo sprint, la nostra Definition of Done indica una applicazione web di aspetto gradevole e performante. L'applicazione risponde correttamente e riporta i dati scelti. In particolare:
-1. Ricerca di una città e restituzione del relativo meteo corrente e forecast tramite homepage (utilizzando il tasto search)
+1. Ricerca di una città e restituzione del relativo meteo corrente e dei 5 giorni successivi tramite homepage (utilizzando il tasto search)
 2. Login e Logout funzionanti, modifica account tramite pagine e tasti relativi
 3. Aggiunta itinerari tramite pagina specifica presente solo in caso di login
 
@@ -118,10 +118,10 @@ Per il secondo sprint, la nostra Definition of Done indica una applicazione web 
 Nel secondo Sprint, il nostro obiettivo è stato quello di costruire la parte di frontend del nostro sito utilizzando REACT, una libreria JS adatta alla costruzione di UI.
 La nostra release comprende dunque le funzionalità indicate nel primo Sprint  (alcune delle quali migliorate), unite a quella dell'itinerario.
 
-Non si sono manifestate particolari difficoltà (se non iniziali, riguardo la comprensione di REACT e Javascript) e il nostro metodo di costruzione della parte frontend si è sviluppato, come quello di backend, prevalentemente lavorando in gruppo, per permettere uniformità decisionale sulla grafica della nostra UI.
+Non si sono manifestate particolari difficoltà (se non riguardo la comprensione di REACT e Javascript) e il nostro metodo di costruzione della parte frontend si è sviluppato, come quello di backend, prevalentemente lavorando in gruppo, per permettere uniformità decisionale sulla grafica della nostra UI.
 Abbiamo inoltre modificato parte del backend per renderlo più duttile per la parte di frontend.
 
 Le uniche piccolezze da sottolineare sono: 
-* Se una pagina viene refreshata, l'utente rimane loggato ma i suoi dati asranno visibili solo se si cambierà pagina e si ritornerà a quella che si voleva visionare.
+* Se una pagina viene refreshata, l'utente rimane loggato ma i suoi dati saranno visibili solo se si cambierà pagina e si ritornerà a quella che si voleva visionare.
 
 * Se l'utente nella Home vuole cercare il meteo di una città, potrà farlo tramite la pressione del tasto "Search" e non tramite la pressione del key "Enter".
