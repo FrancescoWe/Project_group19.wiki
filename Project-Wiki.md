@@ -28,6 +28,8 @@ Il nostro gruppo vorrebbe presentare come prodotto un sito web che idealmente pe
 Per cercare il meteo attuale, dopo essere entrati nel sito, basterà scrivere il nome di una città e poi premere sul tasto search, così da visualizzare a schermo il meteo del giorno corrente e il meteo dei 5 giorni successivi.
 Per visualizzare gli itinerari, invece, si dovrà essere registrati e loggati al sito. Dopo aver effettuato il login, infatti, l'utente vedrà comparire in alto la scritta "Your Itineraries", che, se premuta, rimanderà alla pagina di gestione (e dunque creazione) degli stessi.
 
+Per avviare l'applicazione in locale, digitare il comando "npm run dev" all'interno della cartella "client" e aprire il proprio browser su "localhost:3000".
+
 ***
 ### Variazioni rispetto alla prima milestone
 A differenza della prima milestone, nel progetto non verrà effettuato un login tramite Google, bensì tramite database creato appositamente (anche se la grafica del login è da migliorare e concludere). Sarà necessaria dunque una registrazione che determinerà l'inserimento di un utente nel database stesso. Il login non è necessario per la ricerca del meteo: la sua utilità è strettamente legata alla creazione di un itinerario. Non sarà possibile ricevere notifiche.
