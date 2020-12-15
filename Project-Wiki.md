@@ -122,8 +122,3 @@ La nostra release comprende dunque le funzionalità indicate nel primo Sprint  (
 
 Non si sono manifestate particolari difficoltà (se non riguardo la comprensione di REACT e Javascript) e il nostro metodo di costruzione della parte frontend si è sviluppato, come quello di backend, prevalentemente lavorando in gruppo, per permettere uniformità decisionale sulla grafica della nostra UI.
 Abbiamo inoltre modificato parte del backend per renderlo più duttile per la parte di frontend.
-
-Le uniche piccolezze da sottolineare sono: 
-* Se una pagina viene refreshata, l'utente rimane loggato ma i suoi dati saranno visibili solo se si cambierà pagina e si ritornerà a quella che si voleva visionare.
-
-* Se l'utente nella Home vuole cercare il meteo di una città, potrà farlo tramite la pressione del tasto "Search" e non tramite la pressione del key "Enter".
