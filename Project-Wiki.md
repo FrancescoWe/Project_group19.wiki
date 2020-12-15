@@ -59,8 +59,6 @@ Nella cartella "group_19" sono presenti i file "server.js", "app.js" e il resto 
 
 Le cartelle presenti alla base del progetto sono:
 
-* static: contiene il file "script.js", in cui è definita la logica in JavaScript, il file "index.html" che consiste nell'interfaccia web dell'applicazione, e il file "itinerary.html", che rappresenta una bozza dell'interfaccia web riguardante la gestione degli itinerari.
-
 * testing: contiene i file necessari ai test di Jest.
 
 * client: contiene i file relativi a React, per l'interfaccia utente.
